@@ -146,7 +146,7 @@ ros2 run robot_audio_output audio_output_node
 
 ## 17. 주의 사항
 - 동일 네트워크(Wi-Fi) 연결 필수
-- 비밀번호 없는 SSH 키 인증(RSA) 설정 권장
+- 비밀번호 없는 SSH 키 인증(keygen) 설정 권장
 - 경로 및 궤적 구성을 위해 config/waypoints.yaml 및 config/trajectories.yaml 파일 필수
 
 ## 18. 실행 화면 예시
@@ -191,6 +191,8 @@ trillion_turtlebot3_pyqt_gui/
 ├── config/
 │   ├── trajectories.yaml               # 다중 웨이포인트 궤적 묶음 설정 파일
 │   └── waypoints.yaml                  # 단일 주행 웨이포인트 좌표 및 TTS 설정 파일
+├── docs/
+│   ├── gui_design.pdf
 ├── GUI_Image/                          # GUI 인터페이스용 이미지 자산
 │   └── screenshot.png
 ├── maps/                               # 로봇 주행용 맵 파일
@@ -198,6 +200,7 @@ trillion_turtlebot3_pyqt_gui/
 │   └── classroom.yaml
 ├── README.md                           # 프로젝트 설명서
 ├── requirements.txt                    # python 외부 라이브러리
+├── TestResult.md                         # Software TestResult
 └── src/                                # ROS 2 패키지 소스
     ├── robot_audio_interfaces/         # 커스텀 메시지 패키지
     ├── robot_audio_output/             # 오디오(TTS/Sound) 출력 패키지

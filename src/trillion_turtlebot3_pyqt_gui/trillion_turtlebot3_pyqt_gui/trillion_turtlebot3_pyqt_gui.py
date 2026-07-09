@@ -52,12 +52,10 @@ class TrillionTurtleBot3GuiNode(Node):
         battery_topic = f'{prefix}battery_state'
         follow_waypoints_topic = f'{prefix}follow_waypoints'
 
-        # Publishers
         self.cmd_pub = self.create_publisher(Twist, cmd_topic, 10)
         self.initial_pose_pub = self.create_publisher(PoseWithCovarianceStamped, initpos_topic, 10)
         self.audio_pub = self.create_publisher(AudioCommand, '/audio/command', 10)
 
-        # Subscribers
         qos_profile = QoSProfile(
             reliability=ReliabilityPolicy.BEST_EFFORT,
             history=HistoryPolicy.KEEP_LAST,
@@ -67,11 +65,9 @@ class TrillionTurtleBot3GuiNode(Node):
         self.scan_sub = self.create_subscription(LaserScan, scan_topic, self.scan_callback, qos_profile)
         self.battery_sub = self.create_subscription(BatteryState, battery_topic, self.battery_callback, 10)
 
-        # Action Clients
         self.nav_client = ActionClient(self, NavigateToPose, navpos_topic)
         self.waypoint_client = ActionClient(self, FollowWaypoints, follow_waypoints_topic)
 
-        # State Variables
         self.last_odom = None
         self.goal_handle = None
         self.last_battery_percentage = 0.0
