@@ -1,0 +1,1265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>robotstauts</class>
+ <widget class="QMainWindow" name="robotstauts">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>943</width>
+    <height>1050</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Trillion Turtlebot3 PyQt GUI</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #ffffff;</string>
+  </property>
+  <widget class="QWidget" name="GUI">
+   <widget class="QGroupBox" name="BringUpTitle">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>9</y>
+      <width>300</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Bringup Gui</string>
+    </property>
+    <widget class="QPushButton" name="stopbringup">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>40</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Stop Bringup</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="runbringup">
+     <property name="geometry">
+      <rect>
+       <x>31</x>
+       <y>40</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Run Bringup</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="runnav2">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>80</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Run Nav2</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="runteleop">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>120</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Run Teleop</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="stopnav2">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>80</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Stop Nav2</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="stopteleop">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>120</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Stop Teleop</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="Log">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>780</y>
+      <width>921</width>
+      <height>201</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Log</string>
+    </property>
+    <layout class="QVBoxLayout" name="verticalLayout_2">
+     <item>
+      <widget class="QListWidget" name="LogText"/>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QGroupBox" name="ConnectBox">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>9</y>
+      <width>300</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Connect Box</string>
+    </property>
+    <widget class="QLabel" name="domain_id">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>30</y>
+       <width>90</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Domain ID</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="namespace_2">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>90</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Namespace</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="domain_id_Box">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>30</y>
+       <width>161</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Default 10</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="namespace_box">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>60</y>
+       <width>161</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Default empty</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="connect">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>150</y>
+       <width>89</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Connect</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="exit">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>150</y>
+       <width>81</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Exit</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="disconnect">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>150</y>
+       <width>89</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Disconnect</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="turtlebot">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>90</y>
+       <width>90</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Turtlebot ID</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="turtlebotid">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>90</y>
+       <width>161</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>Default trillion</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="ipaddress">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>120</y>
+       <width>90</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>IP Address</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="ip_address">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>120</y>
+       <width>161</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>192.168.210.100</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="battery_groupbox">
+    <property name="geometry">
+     <rect>
+      <x>630</x>
+      <y>9</y>
+      <width>300</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Battery</string>
+    </property>
+    <widget class="QLabel" name="battery">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>30</y>
+       <width>51</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="sizePolicy">
+      <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+       <horstretch>13</horstretch>
+       <verstretch>0</verstretch>
+      </sizepolicy>
+     </property>
+     <property name="text">
+      <string>Battery</string>
+     </property>
+    </widget>
+    <widget class="QProgressBar" name="battery_bar">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>281</width>
+       <height>23</height>
+      </rect>
+     </property>
+     <property name="value">
+      <number>100</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="battery_voltage_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>100</y>
+       <width>111</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Battery Voltage</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="battery_status">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>130</y>
+       <width>111</width>
+       <height>17</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Battery Status</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="battery_voltage_lineEdit">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>100</y>
+       <width>141</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="battery_status_lineedit">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>130</y>
+       <width>141</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="teleop_groupbox">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>190</y>
+      <width>301</width>
+      <height>301</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Velocity Control</string>
+    </property>
+    <widget class="QLabel" name="linear_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>50</y>
+       <width>81</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Linear m/s</string>
+     </property>
+    </widget>
+    <widget class="QDoubleSpinBox" name="linear_spinBox">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>50</y>
+       <width>161</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="maximum">
+      <double>0.220000000000000</double>
+     </property>
+     <property name="singleStep">
+      <double>0.010000000000000</double>
+     </property>
+     <property name="value">
+      <double>0.100000000000000</double>
+     </property>
+    </widget>
+    <widget class="QLabel" name="angular_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>90</y>
+       <width>101</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Angular rad/s</string>
+     </property>
+    </widget>
+    <widget class="QDoubleSpinBox" name="angular_spinBox">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>90</y>
+       <width>161</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="maximum">
+      <double>2.840000000000000</double>
+     </property>
+     <property name="singleStep">
+      <double>0.010000000000000</double>
+     </property>
+     <property name="value">
+      <double>0.500000000000000</double>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="forward">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>130</y>
+       <width>80</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Forward</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="stop">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>180</y>
+       <width>80</width>
+       <height>51</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>15</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Stop</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="backward">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>250</y>
+       <width>80</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Backward</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="left">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>190</y>
+       <width>80</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Left</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="right">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>190</y>
+       <width>80</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Right</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="preset_goal">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>190</y>
+      <width>300</width>
+      <height>301</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Send_Goal</string>
+    </property>
+    <widget class="QLabel" name="x_label">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>50</y>
+       <width>21</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>X</string>
+     </property>
+    </widget>
+    <widget class="QDoubleSpinBox" name="x_spinbox">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>50</y>
+       <width>81</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="minimum">
+      <double>-20.000000000000000</double>
+     </property>
+     <property name="maximum">
+      <double>20.000000000000000</double>
+     </property>
+    </widget>
+    <widget class="QLabel" name="y_label_">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>50</y>
+       <width>21</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>y</string>
+     </property>
+    </widget>
+    <widget class="QDoubleSpinBox" name="y_spinbox">
+     <property name="geometry">
+      <rect>
+       <x>190</x>
+       <y>50</y>
+       <width>81</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="minimum">
+      <double>-20.000000000000000</double>
+     </property>
+     <property name="maximum">
+      <double>20.000000000000000</double>
+     </property>
+    </widget>
+    <widget class="QLabel" name="yaw_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>90</y>
+       <width>31</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Yaw</string>
+     </property>
+    </widget>
+    <widget class="QDoubleSpinBox" name="yaw_spinbox">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>90</y>
+       <width>81</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="minimum">
+      <double>-20.000000000000000</double>
+     </property>
+     <property name="maximum">
+      <double>20.000000000000000</double>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="preset_goal_CB">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>150</y>
+       <width>121</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="layoutDirection">
+      <enum>Qt::LeftToRight</enum>
+     </property>
+     <item>
+      <property name="text">
+       <string>Home</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Point1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Point2</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QPushButton" name="load_preset">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>150</y>
+       <width>121</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Load Preset</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="send_goal">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>200</y>
+       <width>121</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Send Goal</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="initial_pose">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>250</y>
+       <width>261</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Set Initial Pose</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="cancel_goal">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>200</y>
+       <width>121</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Cancel_goal</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="robot_status">
+    <property name="geometry">
+     <rect>
+      <x>630</x>
+      <y>190</y>
+      <width>300</width>
+      <height>121</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Robot status</string>
+    </property>
+    <widget class="QLineEdit" name="software_status_lineedit">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>60</y>
+       <width>151</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="detective_obstacle_lineedit">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>90</y>
+       <width>151</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="robot_state_lineedit">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>30</y>
+       <width>151</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+    </widget>
+    <widget class="QLabel" name="robot_stat">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>30</y>
+       <width>91</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Robot Status</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="software_status">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>60</y>
+       <width>111</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Software Status</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="DetectiveObstacle">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>90</y>
+       <width>111</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>11</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Detect Obstacle</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="audio_command_gui">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>500</y>
+      <width>451</width>
+      <height>281</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Audio Command GUI</string>
+    </property>
+    <widget class="QTextEdit" name="audio_text_box">
+     <property name="geometry">
+      <rect>
+       <x>13</x>
+       <y>60</y>
+       <width>421</width>
+       <height>91</height>
+      </rect>
+     </property>
+     <property name="placeholderText">
+      <string>TurtleBot3 스피커에 출력할 문장을 입력하세요</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="audio_text_label">
+     <property name="geometry">
+      <rect>
+       <x>16</x>
+       <y>30</y>
+       <width>191</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>9</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>TurtleBot3 Remote Voice Output</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sound_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>181</y>
+       <width>81</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Sound Type</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="sound_combo_box">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>170</y>
+       <width>101</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>Start</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Waypoint</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Goal</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Warning</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Error</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLabel" name="volume">
+     <property name="geometry">
+      <rect>
+       <x>240</x>
+       <y>160</y>
+       <width>81</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Volume</string>
+     </property>
+    </widget>
+    <widget class="QSpinBox" name="spinBox">
+     <property name="geometry">
+      <rect>
+       <x>320</x>
+       <y>170</y>
+       <width>111</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <property name="maximum">
+      <number>10</number>
+     </property>
+     <property name="value">
+      <number>5</number>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="sound_button">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>220</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>E.F Output</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="tts_button">
+     <property name="geometry">
+      <rect>
+       <x>320</x>
+       <y>220</y>
+       <width>111</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>TTS Output</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="all_button">
+     <property name="geometry">
+      <rect>
+       <x>160</x>
+       <y>220</y>
+       <width>131</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>E.F + TTS O.P</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="sound_label_2">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>160</y>
+       <width>81</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Effect (E.F)</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="nav2_waypoint_box">
+    <property name="geometry">
+     <rect>
+      <x>479</x>
+      <y>500</y>
+      <width>451</width>
+      <height>281</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>NAV2 Waypoint</string>
+    </property>
+    <widget class="QGroupBox" name="waypoint_single_box">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>100</y>
+       <width>201</width>
+       <height>141</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Waypoint Single Drive</string>
+     </property>
+     <widget class="QComboBox" name="waypoint_single_box_combobox">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>60</y>
+        <width>181</width>
+        <height>25</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="waypoint_single_box_button">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>100</y>
+        <width>181</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Moving Waypoint</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="waypoint_single_box_label">
+      <property name="geometry">
+       <rect>
+        <x>50</x>
+        <y>30</y>
+        <width>111</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Waypoint Select</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="trajectory_box">
+     <property name="geometry">
+      <rect>
+       <x>230</x>
+       <y>100</y>
+       <width>201</width>
+       <height>141</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Trajectory Sequential Drive</string>
+     </property>
+     <widget class="QComboBox" name="trajectory_box_combobox">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>60</y>
+        <width>181</width>
+        <height>25</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="trajectory_box_button">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>100</y>
+        <width>181</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Moving Trajectory</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="trajectory_box_label">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>30</y>
+        <width>121</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Trajectory Select</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="yaml_groupbox">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>30</y>
+       <width>411</width>
+       <height>61</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>YAML File</string>
+     </property>
+     <widget class="QLabel" name="yaml_label">
+      <property name="geometry">
+       <rect>
+        <x>16</x>
+        <y>29</y>
+        <width>371</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>YAML File Name</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QPushButton" name="moving_cancel">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>244</y>
+       <width>211</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Moving Cancel</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="odom_box">
+    <property name="geometry">
+     <rect>
+      <x>630</x>
+      <y>329</y>
+      <width>300</width>
+      <height>161</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Odometry View</string>
+    </property>
+    <widget class="QLabel" name="odom_x_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>40</y>
+       <width>21</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>X</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="odom_y_label">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>80</y>
+       <width>21</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Y</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="odom_yaw_label">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>120</y>
+       <width>41</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Yaw</string>
+     </property>
+    </widget>
+    <widget class="QLCDNumber" name="odom_x_lcd">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>30</y>
+       <width>130</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="digitCount">
+      <number>7</number>
+     </property>
+    </widget>
+    <widget class="QLCDNumber" name="odom_y_lcd">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>70</y>
+       <width>130</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="digitCount">
+      <number>7</number>
+     </property>
+    </widget>
+    <widget class="QLCDNumber" name="odom_yaw_lcd">
+     <property name="geometry">
+      <rect>
+       <x>60</x>
+       <y>110</y>
+       <width>130</width>
+       <height>40</height>
+      </rect>
+     </property>
+     <property name="digitCount">
+      <number>7</number>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="reset_odom">
+     <property name="geometry">
+      <rect>
+       <x>200</x>
+       <y>80</y>
+       <width>91</width>
+       <height>25</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Reset View</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>943</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuGUI">
+    <property name="title">
+     <string>GUI</string>
+    </property>
+   </widget>
+   <addaction name="menuGUI"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

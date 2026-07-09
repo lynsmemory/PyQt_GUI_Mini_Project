@@ -1,0 +1,48 @@
+trajectories:
+  - name: Traj1
+    waypoints:
+    - wp15
+    - wp22
+  - name: Traj2
+    waypoints:
+    - wp2
+    - wp3
+    - wp4
+    - wp3
+    - wp1
+  - name: Traj3
+    waypoints:
+    - wp2
+    - wp3
+    - wp5
+    - wp11
+    - wp8
+    - wp9
+    - wp10
+    - wp12
+    - wp5
+    - wp3
+    - wp1
+  - name: Traj4
+    waypoints:
+    - wp2
+    - wp3
+    - wp5
+    - wp10
+    - wp8
+    - wp11
+    - wp7
+    - wp9
+    - wp12
+    - wp5
+    - wp3
+    - wp1
+  - name: Traj5
+    waypoints:
+    - wp6
+    - wp7
+    - wp9
+    - wp10
+    - wp11
+    - wp12
+    - wp1
