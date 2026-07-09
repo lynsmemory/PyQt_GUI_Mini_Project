@@ -200,7 +200,7 @@ trillion_turtlebot3_pyqt_gui/
 │   └── classroom.yaml
 ├── README.md                           # 프로젝트 설명서
 ├── requirements.txt                    # python 외부 라이브러리
-├── TestResult.md                         # Software TestResult
+├── TestResult.md                       # Software TestResult
 └── src/                                # ROS 2 패키지 소스
     ├── robot_audio_interfaces/         # 커스텀 메시지 패키지
     ├── robot_audio_output/             # 오디오(TTS/Sound) 출력 패키지
